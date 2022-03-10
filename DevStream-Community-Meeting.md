@@ -1,7 +1,5 @@
 # Pilot / 首秀
 
-## English Version
-
 ### Subject
 
 DevStream Community Meeting
@@ -22,8 +20,6 @@ DevStream Community Meeting
 - Click to join the meeting or add it to your meeting list: https://meeting.tencent.com/dm/xqxQ3p6KVqat
 - #TencentMeeting：733-606-159
 - Live broadcast：https://meeting.tencent.com/l/dANEkWgGSoWS
-
-## 中文版
 
 ### 主题
 
