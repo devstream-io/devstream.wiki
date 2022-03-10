@@ -21,11 +21,11 @@ DevStream Community Meeting
 - #TencentMeeting：733-606-159
 - Live broadcast：https://meeting.tencent.com/l/dANEkWgGSoWS
 
-# DevStream 社区例会 - 首秀
+# 1. DevStream 社区例会 - 首秀
 
 ## 主题
 
-1. DevStream 社区例会
+DevStream 社区例会
 
 ## 议程
 
