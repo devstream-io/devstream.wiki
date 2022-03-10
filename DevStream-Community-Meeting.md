@@ -17,13 +17,9 @@ DevStream Community Meeting
 
 ## How to Join
 
-Click to join the meeting or add it to your meeting list:
-
-https://meeting.tencent.com/dm/xqxQ3p6KVqat
-
-#TencentMeeting：733-606-159
-
-Live broadcast：https://meeting.tencent.com/l/dANEkWgGSoWS
+- Click to join the meeting or add it to your meeting list: https://meeting.tencent.com/dm/xqxQ3p6KVqat
+- #TencentMeeting：733-606-159
+- Live broadcast：https://meeting.tencent.com/l/dANEkWgGSoWS
 
 # DevStream 社区例会 - 首秀
 
@@ -44,8 +40,6 @@ DevStream 社区例会
 
 ## 入会方式
 
-- 点击链接入会，或添加至会议列表：
-https://meeting.tencent.com/dm/xqxQ3p6KVqat
+- 点击链接入会，或添加至会议列表：https://meeting.tencent.com/dm/xqxQ3p6KVqat
 - #腾讯会议：733-606-159
-- 会议直播：
-https://meeting.tencent.com/l/dANEkWgGSoWS
+- 会议直播：https://meeting.tencent.com/l/dANEkWgGSoWS
