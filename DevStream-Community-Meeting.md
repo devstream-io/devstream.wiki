@@ -1,6 +1,6 @@
 # Pilot / 首秀
 
-## 1. DevStream Community Meeting - Pilot
+## English Version
 
 ### Subject
 
@@ -23,7 +23,7 @@ DevStream Community Meeting
 - #TencentMeeting：733-606-159
 - Live broadcast：https://meeting.tencent.com/l/dANEkWgGSoWS
 
-## 1. DevStream 社区例会 - 首秀
+## 中文版
 
 ### 主题
 
