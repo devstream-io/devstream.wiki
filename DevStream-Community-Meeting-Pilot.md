@@ -11,7 +11,7 @@ DevStream Community Meeting
 
 ### Date and Time
 
-2022 Mar 15th 16:00-16:30 GMT+08:00
+2022 Mar 20th 20:00-20:30 GMT+08:00
 
 ### How to Join
 
@@ -34,7 +34,7 @@ DevStream 社区例会
 
 ### 时间
 
-3月15日（周二） 16:00-16:30
+3月20日（周日） 20:00-20:30
 
 ### 入会方式
 
