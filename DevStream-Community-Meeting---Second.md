@@ -4,7 +4,10 @@ DevStream Community Meeting
 
 ### Agenda
 
-1. //todo
+1. DevStream update: repo, website, etc.
+2. Introduction to our new members since March 2022.
+3. Guide: how to create a pull request to DevStream.
+4. Q&A
 
 ### Date and Time
 
