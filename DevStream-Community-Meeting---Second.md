@@ -15,8 +15,8 @@ DevStream Community Meeting
 
 ### How to Join
 
-- Click to join the meeting or add it to your meeting list: //todo
-- #TencentMeeting：//todo
+- Click to join the meeting or add it to your meeting list: https://meeting.tencent.com/dm/peloK5FGAz6L
+- #TencentMeeting：703-994-750
 
 ---
 
@@ -37,5 +37,5 @@ DevStream 社区例会
 
 ### 入会方式
 
-- 点击链接入会，或添加至会议列表：//todo
-- #腾讯会议：//todo
+- 点击链接入会，或添加至会议列表：https://meeting.tencent.com/dm/peloK5FGAz6L
+- #腾讯会议：703-994-750
