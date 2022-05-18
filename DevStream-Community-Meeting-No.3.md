@@ -7,11 +7,11 @@
 
 ### Date and Time
 
-2022 May 22nd 19:30-20:10 GMT+08:00
+May 22, 2022 19:30-20:10 GMT+08:00
 
 ### How to Join
 
-- Click to join the meeting or add it to your meeting list:https://meeting.tencent.com/dm/McJFY4YUGLCB
+- Click to join the meeting or add it to your meeting list: https://meeting.tencent.com/dm/McJFY4YUGLCB
 - #TencentMeeting：438-724-989
 
 ---
@@ -33,7 +33,3 @@
 
 - 点击链接入会，或添加至会议列表：https://meeting.tencent.com/dm/McJFY4YUGLCB
 - #腾讯会议：438-724-989
-
-
-
- 
