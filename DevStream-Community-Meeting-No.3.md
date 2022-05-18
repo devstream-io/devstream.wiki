@@ -1,0 +1,37 @@
+## DevStream Community Meeting No.3
+
+### Agenda
+
+1. Version v0.5.1 release
+2. OSPP warm up
+3. DevStream/DevLake community huddle
+4. Q&A
+
+### Date and Time
+
+2022 Apr 21st or 22nd 19:30-20:00 GMT+08:00
+
+### How to Join
+
+- Click to join the meeting or add it to your meeting list: (TODO)
+- #TencentMeeting：(TODO)
+
+---
+
+## DevStream第三次社区例会
+
+### 议程
+
+1. v0.5.1版本发布
+2. 开源之夏活动预热
+3. DevStream/DevLake community huddle
+4. Q&A 互动
+
+### 时间
+
+4月17日（周日） 19:30-20:10
+
+### 入会方式
+
+- 点击链接入会，或添加至会议列表：(TODO)
+- #腾讯会议：(TODO)
