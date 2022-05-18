@@ -1,5 +1,3 @@
-## DevStream Community Meeting No.3
-
 ### Agenda
 
 1. Version v0.5.1 release
