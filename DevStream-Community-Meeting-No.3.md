@@ -1,7 +1,7 @@
 ### Agenda
 
-1. Version v0.5.1 release
-2. OSPP warm up
+1. Version v0.6.0 release
+2. OSPP warm-up
 3. DevStream/DevLake community huddle
 4. Q&A
 
@@ -20,7 +20,7 @@ May 22, 2022 19:30-20:10 GMT+08:00
 
 ### 议程
 
-1. v0.5.1版本发布
+1. v0.6.0版本发布
 2. 开源之夏活动预热
 3. DevStream/DevLake community huddle
 4. Q&A 互动
