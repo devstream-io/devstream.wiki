@@ -2,6 +2,9 @@
 
 DevStream Community Meeting
 
+### Regular meeting video
+- address：https://www.bilibili.com/video/BV1T34y1i7B1?spm_id_from=333.999.0.0
+
 ### Agenda
 
 1. DevStream update: repo, website, etc.
