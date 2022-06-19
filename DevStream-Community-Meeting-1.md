@@ -2,6 +2,9 @@
 
 DevStream Community Meeting
 
+### Regular meeting video
+- address：https://www.bilibili.com/video/BV18Z4y167Tc?spm_id_from=333.999.0.0&vd_source=b35567c538d0f00b33337d0d2eb045c9
+
 ### Agenda
 
 1. Who is DevStream, anyway? Who are the users? Tell us your story!
