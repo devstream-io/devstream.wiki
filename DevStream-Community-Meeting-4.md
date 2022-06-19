@@ -1,3 +1,6 @@
+### Regular meeting video 
+- address：  https://www.bilibili.com/video/BV14Y411N71n?spm_id_from=333.999.0.0&vd_source=b35567c538d0f00b33337d0d2eb045c9
+
 ### Agenda
 
 - DevStream has entered the CNCF Sandbox successfully! @Tiexin
@@ -38,3 +41,5 @@ June 19, 2022 19:30-20:10 GMT+08:00
 
 - 点击链接入会，或添加至会议列表：https://meeting.tencent.com/dm/c6OOMJvVM51Y
 - 腾讯会议ID：812-935-546
+
+
