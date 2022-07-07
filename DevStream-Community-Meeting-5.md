@@ -24,6 +24,21 @@ Tencent Meeting:
 
 ## 议程
 
+1. DevStream 介绍与社区动向：CNCF、插件开发、新版证书、贡献体验、交流开放。
+2. v0.7.0发布：单配置文件支持；gitlab增强；新插件tekton、gitlab-ce-docker：本地e2e。
+3. 最新特性：quickstart一键脚本；jenkins插件prod ready；文档更新；死链检查CI。
+4. 团队新成员介绍：侯雪城、孟佳烽。
+5. 欢迎新晋contributors，新晋contributors发言。
+6. 如何参与开源项目 - 细说 GitHub 上的 PR 全过程。
+7. Q&A 、建议征集。
+
 ## 时间
 
+7月10号 19:30 - 20:10 星期日 
+
 ## 入会方式
+
+腾讯会议：
+会议时间：2022/07/10 19:30-20:10 (GMT+08:00) 中国标准时间 - 北京
+链接：https://meeting.tencent.com/dm/QUrJGlcFPdmO
+会议号：572-828-690
