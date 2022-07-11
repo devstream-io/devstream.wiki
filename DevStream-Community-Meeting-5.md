@@ -1,3 +1,7 @@
+## Community Meeting Recordings
+Video: https://www.bilibili.com/video/bv1xg411f7dt
+Podcast: https://www.ximalaya.com/keji/68281252/551020524
+
 ## Agenda
 
 1. DevStream intro and recent updates (CNCF, plugins, credly, openness discussion)
