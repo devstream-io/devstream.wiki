@@ -28,6 +28,6 @@ Tencent Meeting:
 
 ## 入会方式
 腾讯会议： 
-会议时间：2022/08/07 19:30-20:15 (GMT+08:00) 中国标准时间 - 北京 
-链接：https://meeting.tencent.com/dm/pSltkH9D384f
-会议号：811-280-654
+* 会议时间：2022/08/07 19:30-20:15 (GMT+08:00) 中国标准时间 - 北京 
+* 链接：https://meeting.tencent.com/dm/pSltkH9D384f
+* 会议号：811-280-654
