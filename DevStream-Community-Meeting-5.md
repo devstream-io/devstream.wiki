@@ -26,6 +26,10 @@ Tencent Meeting:
 
 ---
 
+## 例会录播
+
+视频：https://www.bilibili.com/video/BV1xd4y1m71L
+
 ## 议程
 
 1. DevStream 介绍与社区动向：CNCF、插件开发、新版证书、贡献体验、交流开放。
