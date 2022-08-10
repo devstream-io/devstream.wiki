@@ -1,3 +1,7 @@
+## Community Meeting Recordings
+
+video: https://www.bilibili.com/video/BV1xd4y1m71L
+
 ## Agenda
 
 1. DevStream Roadmap Sharing - Best Practices (Tiexin Guo)
@@ -15,6 +19,9 @@ Tencent Meeting:
 * 2022/08/07 19:30-20:15 (GMT+08:00)
 * https://meeting.tencent.com/dm/pSltkH9D384f
 * Meeting number: 811-280-654
+
+## 例会录播
+视频：https://www.bilibili.com/video/BV1xd4y1m71L
 
 ## 议程
 1. DevStream Roadmap 分享 - 最佳实践（郭铁心）
