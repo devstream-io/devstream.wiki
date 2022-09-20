@@ -1,6 +1,6 @@
 ## Community Meeting Recordings
 
-video: TODO
+video: https://www.bilibili.com/video/BV1he411M7DJ
 
 ## Agenda
 
@@ -23,7 +23,7 @@ Tencent Meeting:
 ---
 
 ## 例会录播
-视频：TODO
+视频：https://www.bilibili.com/video/BV1he411M7DJ
 
 议程：
 1. v0.9.0 发布 & 新工具链预热：GitLab + Jenkins + Harbor @胡涛
