@@ -31,3 +31,7 @@ Nov 20, Sunday, 19:30 - 20:15 CET+8
 
 - 腾讯会议链接：https://meeting.tencent.com/dm/y4X0cB6T2fkW
 - 会议号：386-279-114
+
+## 会议录制
+
+https://www.bilibili.com/video/BV1KG4y1d7Y1
