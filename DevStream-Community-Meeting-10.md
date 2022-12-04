@@ -1,7 +1,7 @@
 ## Agenda
 
 1. v0.10.0 release introduction
-2. New feature: app-centric config introductionintroduction
+2. New feature: app-centric config introduction
 3. app-centric config demo
 
 ## Date & Time
