@@ -29,3 +29,7 @@ Dec 4, 2022, Sunday, 19:30 - 20:15 CET+8
 
 - 腾讯会议链接：https://meeting.tencent.com/dm/32XHHjHnTuu8
 - 会议号：519-570-025
+
+## 视频录制地址
+
+https://www.bilibili.com/video/BV1MP411K7D3
