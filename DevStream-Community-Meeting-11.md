@@ -15,6 +15,10 @@ Jan 8, 2023, Sunday, 19:30 - 20:15 UTC+8
 - Tencent Meeting Link: https://meeting.tencent.com/dm/oy8zEu2rJDru
 - Tencent Meeting Number: 387-721-995
 
+## Meeting Recording
+
+https://www.bilibili.com/video/BV1yY411C7qH/
+
 ---
 
 ## 会议日程
@@ -36,4 +40,4 @@ Jan 8, 2023, Sunday, 19:30 - 20:15 UTC+8
 
 ## 视频录制地址
 
-TODO
+https://www.bilibili.com/video/BV1yY411C7qH/
